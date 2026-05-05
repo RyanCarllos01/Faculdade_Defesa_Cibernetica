@@ -2,9 +2,9 @@ import psycopg2
 conexao = psycopg2.connect(
     database="lojadb",
     host="localhost",        # servidor
-    user="postgres",
-    password="Femsa@femsa@24",  # senha do banco
-    port="5432"              # porta padrão do PostgreSQL
+    user="",
+    password="",  # senha do banco
+    port=""              # porta padrão do PostgreSQL
 )
 print("Conexão com o Banco de Dados aberta com sucesso")
 
